@@ -17,12 +17,12 @@ pip install -r requirements.txt
 ## Запуск
 
 ```
-python -m labs.lab05.main --input-dir labs/lab05/data/variant_01 --output-dir labs/lab05/results/run_01
+python -m labs.lab05.main --input-dir labs/lab05/data/variant_01 --output-dir labs/lab05/results/run_02
 ```
 
 Каталог результатів має бути новим або порожнім, інакше програма завершується
 з повідомленням і нічого не перезаписує. Для наступного запуску вкажіть інший
-каталог (наприклад, `run_02`).
+каталог (наприклад, `run_03`).
 
 ## Вихідні файли
 
