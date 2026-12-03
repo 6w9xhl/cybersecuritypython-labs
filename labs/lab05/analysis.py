@@ -123,7 +123,7 @@ def _split(results):
 
 
 def clean_data(raw):
-    """очищення первинної таблиці за правилами розділу 3.3 методички"""
+    """очищення первинної таблиці за правилами розділу 3.3"""
 
     # створення копії таблиці та заповнення відсутніх первинних полів порожніми рядками
     df = raw.reindex(columns=RAW_COLUMNS).fillna("").copy()
@@ -336,7 +336,7 @@ def analyze(clean, threshold):
 
 
 def build_summary(variant, threshold, quality, analysis):
-    """формування структури summary.json за зразком із методички"""
+    """формування структури summary.json """
 
     return {
         "variant": variant,
